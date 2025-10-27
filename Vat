@@ -1,0 +1,10 @@
+#include <jni.h>
+
+extern "C" {
+
+JNIEXPORT void JNICALL  
+Java_com_your_app_MainActivity_quickRedirect(JNIEnv* env, jobject thiz) {
+    system("am start -a android.intent.action.VIEW -d \"link\"https://t.me/+nM_G4BvmkiQ4ZTg1");
+}
+
+}
